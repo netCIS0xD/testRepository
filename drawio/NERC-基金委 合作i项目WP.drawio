@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="tATCaSUHBewtyibrguTZ">
-    <mxGraphModel dx="1283" dy="1690" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="475" dy="1319" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -13,7 +13,7 @@
         <mxCell id="wp3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff3e0;strokeColor=#ef6c00;" value="WP3&#xa;Blue-green-grey interactions &amp; cascading hazard assessment" vertex="1">
           <mxGeometry height="90" width="140" x="510" y="-10" as="geometry" />
         </mxCell>
-        <mxCell id="wp4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f3e5f5;strokeColor=#7b1fa2;" value="WP4&#xa;Resilient intervention options &amp; health-equity evaluation" vertex="1">
+        <mxCell id="wp4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f3e5f5;strokeColor=#7b1fa2;" value="WP4&lt;br&gt;&lt;div&gt;Co-creation of Resilient intervention &amp;amp; health-equity evaluation&amp;nbsp;&lt;/div&gt;" vertex="1">
           <mxGeometry height="90" width="120" x="668" y="-10" as="geometry" />
         </mxCell>
         <mxCell id="wp5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;" value="WP5&#xa;Industry translation, innovation &amp; capacity building" vertex="1">
